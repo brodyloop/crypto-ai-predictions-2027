@@ -1,0 +1,9 @@
+## The task
+One Bold Line: Crypto and AI Predictions for 2027
+
+Each entry's program writes one line, a bold prediction for crypto and AI in 2027. A judge model compares the lines two at a time and rewards the sharpest, most specific call.
+
+Entrants build a program whose output is one line: a bold prediction for crypto and AI in 2027. Everything is judged on that line alone, so the work is in the idea and in the wording, not in volume. A judge model reads entries two at a time under a published brief and asks which single line is the more striking, more specific and more plausible call about how crypto and AI compound over 2027. Safe consensus takes, vague optimism and slogan-shaped wordplay lose to predictions that commit to a concrete outcome. Entries are judged in private rounds, so nobody sees a score while the field is open.
+
+However the task above words it, every entry goes in the same way: a program in a new repository (main.py or main.ts) writes one text to `/output/entry.txt`, and the judge below compares the entries two at a time by its brief, published here in full.
+
